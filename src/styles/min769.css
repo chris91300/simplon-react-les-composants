@@ -1,0 +1,84 @@
+@media screen and (min-width: 769px) {
+    
+  section, header{
+      padding: var(--padding-smaller) var(--padding-medium);
+      
+  }
+
+  header{
+    & a:hover{
+      color: var(--primary-color);
+    }
+  }
+
+  .responsive-container{
+      flex-direction: row;
+      &.reverse{
+          flex-direction: row-reverse;
+      }
+      
+  }
+
+  .main-container{
+      width: 80%;
+      max-width: 1344px;
+  }
+
+  .card{
+    width: 100%;
+  }
+
+  #feature-section{
+    padding: var(--padding-medium) var(--padding-medium);
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    column-gap: 1.5rem;
+  }
+
+  #hero-section{
+    padding: 2rem var(--padding-medium);
+    & .column-container{
+      max-width: 30%;
+    }
+    & .responsive-container{
+      justify-content: space-between;
+    }
+    & .hero-images-container {
+        width: 50%;
+   }
+
+  }
+  
+  #why-signal-section{
+  margin-top: 100px;
+  margin-bottom: 100px;
+  & h2{
+    font-size: 2rem;
+    text-align: center;
+  }
+  & p{
+    text-align: center;
+  }
+  }
+
+  #information-section, #no-publicity-section,#free-apply-section{
+  & .img-container{    
+    max-width: 100%;
+  }
+  & .column-container{
+    width: 50%;
+  }
+  }  
+
+  footer{
+    flex-direction: row;
+    gap: 1rem;
+    .footer-informations{
+      order: -1;
+      width: 100%;
+    }
+    & a:hover{
+      text-decoration: underline;
+    }
+  }
+}
