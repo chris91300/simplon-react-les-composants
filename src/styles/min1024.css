@@ -1,0 +1,68 @@
+
+@media (min-width: 1024px){
+  :root{
+    --padding-medium: 8rem;
+  }
+
+  body{
+    padding-top: 53px;
+  }
+
+  header{
+    --padding-smaller: 1rem;
+  }
+
+  .logo{
+    height: 52px;
+  }
+
+  .menu-burger{
+      display: none;
+  }
+
+  nav{
+      display: flex;
+  }
+
+  .img-container{
+    display: flex;
+    
+    & img{
+      width: 70%;
+    }
+    
+  }
+
+  #hero-section{
+    & .column-container{
+      margin-top: 150px
+    }
+    & img{
+      width: 300px; 
+    }
+  }
+
+  #information-section{
+    & .img-container{
+      justify-content: center;
+    }
+  }
+
+  #free-apply-section{
+    & .img-container{      
+      justify-content: end;
+    }
+  }
+
+  footer{
+    --padding-small: 3rem;
+    padding: var(--padding-small) var(--padding-medium);
+    .footer-informations{
+      width: 50%;
+    }
+
+    & .link-list-container{
+      width: 20%;
+    }
+  }
+}
